@@ -13,10 +13,10 @@ const server = http.createServer(app);
 const port = process.env.PORT || 5000;
 
 const dbConfig = {
-  host: "localhost",
-  user: "root",
-  password: "password",
-  database: "deporteysalud",
+  host: process.env.DB_HOST,
+  user: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
+  database: process.env.DATABASE,
 };
 
 const sessionStore = new MySQLStore({
